@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telkom Indonesia</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Header & Navigasi -->
+  <header class="bg-red-700 text-white py-3 px-6">
+    <nav class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-3">
+      <!-- Logo -->
+      <a href="#beranda" class="flex items-center">
+        <img src="images.png" alt="Logo Telkom Indonesia" class="h-10 w-auto mr-4">
+        <span class="font-bold text-lg">Telkom Indonesia</span>
+      </a>
+
+      <!-- Menu Navigasi -->
+      <div class="flex gap-4 md:gap-8 font-medium">
+        <a href="#beranda" class="px-2 hover:text-red-200 transition-colors">Home</a>
+        <a href="#about" class="px-2 hover:text-red-200 transition-colors">About</a>
+        <a href="#services" class="px-2 hover:text-red-200 transition-colors">Services</a>
+        <a href="#contact" class="px-2 hover:text-red-200 transition-colors">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Bagian Beranda / Hero Section -->
+    <section id="beranda" class="bg-pink-50 min-h-[70vh] flex flex-col items-center justify-center text-center px-6 py-16">
+      <h1 class="text-4xl md:text-6xl font-bold text-red-700 mb-6">Connecting Indonesia</h1>
+      <p class="text-lg md:text-xl text-gray-700 mb-10 max-w-2xl">Menghubungkan Indonesia melalui teknologi digital.</p>
+      <a href="#about" class="bg-red-700 hover:bg-red-800 text-white font-semibold px-8 py-3 rounded-full transition-colors shadow-lg">
+        Pelajari Lebih Lanjut
+      </a>
+    </section>
+
+    <!-- Bagian Tentang Kami -->
+    <section id="about" class="py-16 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-red-700 mb-6">Tentang Telkom Indonesia</h2>
+        <p class="text-lg text-gray-700 leading-relaxed">
+          Telkom Indonesia merupakan perusahaan teknologi informasi dan komunikasi yang mendukung transformasi digital Indonesia.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bagian Layanan -->
+    <section id="services" class="py-16 px-6 bg-gray-50">
+      <div class="max-w-6xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-red-700 mb-10">Layanan Kami</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <h3 class="text-xl font-semibold text-red-700 mb-3">Jaringan Internet</h3>
+            <p class="text-gray-600">Koneksi cepat dan andal di seluruh Indonesia.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <h3 class="text-xl font-semibold text-red-700 mb-3">Solusi Digital</h3>
+            <p class="text-gray-600">Transformasi digital untuk bisnis dan perusahaan.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <h3 class="text-xl font-semibold text-red-700 mb-3">Layanan Pelanggan</h3>
+            <p class="text-gray-600">Dukungan 24 jam untuk kebutuhan Anda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Kontak -->
+    <section id="contact" class="py-16 px-6">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-red-700 mb-6">Hubungi Kami</h2>
+        <p class="text-lg text-gray-700 mb-2">Jl. Japati No. 1, Bandung, Indonesia</p>
+        <p class="text-lg text-gray-700 mb-2">Telp: 147</p>
+        <p class="text-lg text-gray-700">Email: info@telkom.co.id</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-red-700 text-white py-6 text-center">
+    <p>&copy; 2026 Telkom Indonesia. Semua Hak Dilindungi.</p>
+  </footer>
+
+</body>
+</html>
